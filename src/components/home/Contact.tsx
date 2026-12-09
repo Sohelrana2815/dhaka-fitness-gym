@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Image from "next/image";
 
 export default function ContactSection() {
@@ -131,46 +131,6 @@ export default function ContactSection() {
                 sizes="(max-width: 1024px) 100vw, 450px"
                 className="object-cover object-top"
               />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom Dark Strip (Email Now / Follow Us / We Accept) */}
-      <div className="mt-14 bg-[#181818] text-white border-t border-white/10">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/10 md:grid-cols-3 md:divide-x md:divide-y-0">
-          {/* Email Now */}
-          <div className="flex flex-col items-center justify-center py-6 px-4 text-center">
-            <span className="text-xs font-medium tracking-wide text-neutral-300">
-              Email Now
-            </span>
-            <span className="mt-1 text-sm font-bold text-white">
-              contact@dhakafitnessgym.com
-            </span>
-          </div>
-
-          {/* Follow Us */}
-          <div className="flex flex-col items-center justify-center py-6 px-4 text-center">
-            <span className="text-xs font-bold uppercase tracking-wider text-white">
-              Follow Us
-            </span>
-            <div className="mt-2.5 flex items-center gap-3 text-xs text-neutral-300">
-              <span className="rounded bg-white/10 px-2.5 py-1">FB</span>
-              <span className="rounded bg-white/10 px-2.5 py-1">IG</span>
-              <span className="rounded bg-white/10 px-2.5 py-1">YT</span>
-              <span className="rounded bg-white/10 px-2.5 py-1">X</span>
-            </div>
-          </div>
-
-          {/* We Accept */}
-          <div className="flex flex-col items-center justify-center py-6 px-4 text-center">
-            <span className="text-xs font-bold uppercase tracking-wider text-white">
-              We Accept
-            </span>
-            <div className="mt-2.5 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-neutral-200">
-              <span className="rounded bg-white/10 px-2.5 py-1">VISA</span>
-              <span className="rounded bg-white/10 px-2.5 py-1">MASTER</span>
-              <span className="rounded bg-white/10 px-2.5 py-1">AMEX</span>
             </div>
           </div>
         </div>
