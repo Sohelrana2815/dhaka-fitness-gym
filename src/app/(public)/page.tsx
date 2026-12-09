@@ -8,14 +8,16 @@ import Transformation from "@/components/home/Transformation";
 
 export default function HomePage() {
   return (
-    <main>
-      <HeroSection />
-      <AboutSection />
-      <TrainerSection />
-      <Transformation />
-      <PricingSection />
-      <ReviewsSection />
-      <ContactSection />
-    </main>
+    <>
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <TrainerSection />
+        <Transformation />
+        <PricingSection />
+        <ReviewsSection />
+        <ContactSection />
+      </main>
+    </>
   );
 }
