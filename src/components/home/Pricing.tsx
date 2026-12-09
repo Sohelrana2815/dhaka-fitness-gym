@@ -13,60 +13,60 @@ interface PricingPlan {
 
 const PRICING_PLANS: PricingPlan[] = [
   {
-    id: "starter",
-    name: "Starter Plan",
+    id: "monthly",
+    name: "Monthly Starter",
     tagline: "Essential gym floor access for beginners",
-    price: "$29",
+    price: "৳1,500",
     period: "/ Month",
     features: [
-      "Full Gym & Cardio Access",
-      "Locker & Shower Facilities",
+      "Full Gym & Cardio Floor Access",
+      "Locker & Washroom Facilities",
       "1 Initial Fitness Assessment",
-      "Standard Operating Hours",
+      "General Floor Trainer Guidance",
     ],
   },
   {
-    id: "pro",
-    name: "Pro Transformation",
+    id: "quarterly",
+    name: "3-Month Transformation",
     tagline: "Most chosen for steady muscle & fat loss",
-    price: "$59",
-    period: "/ Month",
+    price: "৳4,000",
+    period: "/ 3 Months",
     featured: true,
     badge: "Most Popular",
     features: [
-      "24/7 Unlimited Gym Access",
-      "All Group HIIT & Strength Classes",
-      "2 Personal Training Sessions / Mo",
-      "Custom Macro & Nutrition Guide",
-      "Monthly Body Composition Scan",
+      "Unlimited Gym & Cardio Access",
+      "Custom Workout Routine Plan",
+      "2 Personal Training Sessions",
+      "Basic Diet & Nutrition Guideline",
+      "Monthly Body Progress Checkup",
     ],
   },
   {
-    id: "elite",
-    name: "Elite Coaching",
-    tagline: "1-on-1 coaching for maximum results",
-    price: "$99",
-    period: "/ Month",
+    id: "half-yearly",
+    name: "6-Month Pro",
+    tagline: "Dedicated coaching for serious physique goals",
+    price: "৳7,500",
+    period: "/ 6 Months",
     features: [
-      "24/7 VIP Gym & Recovery Access",
-      "Weekly 1-on-1 Personal Training",
-      "Tailored Meal & Supplement Plan",
-      "Priority Class & Coach Booking",
-      "Free Guest Pass (2x / Month)",
+      "Unlimited Gym & Cardio Access",
+      "4 Personal Training Sessions",
+      "Tailored Diet & Supplement Plan",
+      "Priority Floor Trainer Support",
+      "Free Admission Fee Waiver",
     ],
   },
   {
     id: "annual",
-    name: "Annual Pass",
-    tagline: "Best value for committed athletes",
-    price: "$499",
+    name: "Annual VIP Pass",
+    tagline: "Best value for committed year-round athletes",
+    price: "৳13,500",
     period: "/ Year",
     features: [
-      "All Pro Transformation Benefits",
-      "2 Months Free vs Monthly Billing",
-      "4 Personal Training Sessions",
-      "Official Gym Apparel Starter Kit",
-      "Freeze Membership Up to 30 Days",
+      "All 6-Month Pro Benefits Included",
+      "Save ৳4,500 vs Monthly Billing",
+      "8 Personal Training Sessions",
+      "Dhaka Fitness Gym T-Shirt & Shaker",
+      "Membership Freeze Up to 30 Days",
     ],
   },
 ];
@@ -90,7 +90,7 @@ export default function PricingSection() {
             <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z" />
             </svg>
-            <span>Pricing Plans</span>
+            <span>Membership Packages</span>
             <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z" />
             </svg>
@@ -101,8 +101,8 @@ export default function PricingSection() {
           </h2>
 
           <p className="text-sm text-neutral-400 sm:text-base">
-            Flexible plans built for every fitness goal. Upgrade, pause, or
-            customize your training package anytime.
+            Affordable packages at Dhaka Fitness Gym, Pollibiddut, Savar.
+            Upgrade or customize your training package anytime.
           </p>
         </div>
 
@@ -138,7 +138,7 @@ export default function PricingSection() {
 
                   {/* Price */}
                   <div className="my-6 border-y border-white/10 py-5 flex items-baseline gap-1.5">
-                    <span className="text-4xl font-black tracking-tight text-white sm:text-[44px]">
+                    <span className="text-3xl font-black tracking-tight text-white sm:text-[38px]">
                       {plan.price}
                     </span>
                     <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">

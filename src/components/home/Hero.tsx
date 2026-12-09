@@ -8,7 +8,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 z-0">
         <Image
           src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop"
-          alt="Gym background"
+          alt="Dhaka Fitness Gym training floor background"
           fill
           priority
           className="object-cover object-center opacity-15 grayscale"
@@ -50,32 +50,50 @@ export default function HeroSection() {
               >
                 <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z" />
               </svg>
-              <span>Welcome to Dhaka Fitness Gym</span>
+              <span>Dhaka Fitness Gym • Pollibiddut, Savar</span>
             </div>
 
             {/* Main Headline */}
             <h1 className="text-4xl font-black uppercase leading-[1.06] tracking-tight text-white sm:text-5xl md:text-6xl xl:text-[64px]">
-              No Excuses. Just
+              Great Personality.
               <br />
-              Reps, Sweat,
+              Banging Body.
               <br />
-              And Results
+              Zero Excuses.
             </h1>
 
             {/* Subtitle */}
             <p className="max-w-lg text-sm leading-relaxed text-neutral-300 sm:text-base">
-              Push past limits, crush every rep, and own your transformation.
-              This is your grind zone — where effort meets results. No
-              shortcuts. No excuses. Only growth.
+              I hit the gym because I think my great personality needs a banging
+              body. Train at Olympia Plaza, Amar School Shonglogno,
+              Pollibiddut, Savar, Dhaka — connect with us on{" "}
+              <a
+                href="https://www.facebook.com/dhakafitnessgym/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white underline decoration-[#E61E2A] underline-offset-4 hover:text-[#E61E2A]"
+              >
+                Facebook
+              </a>{" "}
+              and{" "}
+              <a
+                href="https://www.instagram.com/dhakafitnessgym"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white underline decoration-[#E61E2A] underline-offset-4 hover:text-[#E61E2A]"
+              >
+                Instagram
+              </a>
+              .
             </p>
 
             {/* Primary CTA Button */}
             <div className="pt-2">
               <Link
-                href="#schedule"
+                href="#contact"
                 className="group inline-flex items-center gap-2.5 bg-[#E61E2A] px-7 py-4 text-xs font-bold uppercase tracking-wider text-white transition-all duration-200 hover:bg-[#c81621] active:scale-[0.99] sm:text-sm"
               >
-                <span>View Class Schedule</span>
+                <span>Visit Olympia Plaza, Savar</span>
                 <svg
                   className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   fill="none"
@@ -99,7 +117,7 @@ export default function HeroSection() {
             <div className="relative h-[420px] w-full max-w-[540px] sm:h-[520px] lg:h-[620px]">
               <Image
                 src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1470&auto=format&fit=crop"
-                alt="Bodybuilder lifting barbell"
+                alt="Dhaka Fitness Gym athlete lifting barbell"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"

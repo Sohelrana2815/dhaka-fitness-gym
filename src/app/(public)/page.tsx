@@ -4,6 +4,7 @@ import HeroSection from "@/components/home/Hero";
 import PricingSection from "@/components/home/Pricing";
 import ReviewsSection from "@/components/home/Reviews";
 import TrainerSection from "@/components/home/Trainer";
+import Transformation from "@/components/home/Transformation";
 
 export default function HomePage() {
   return (
@@ -11,6 +12,7 @@ export default function HomePage() {
       <HeroSection />
       <AboutSection />
       <TrainerSection />
+      <Transformation />
       <PricingSection />
       <ReviewsSection />
       <ContactSection />

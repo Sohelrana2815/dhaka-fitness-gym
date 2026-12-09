@@ -82,7 +82,7 @@ export default function AboutSection() {
               <div className="relative z-10 h-[92%] w-[86%] overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1470&auto=format&fit=crop"
-                  alt="Male athlete training with dumbbells"
+                  alt="Dhaka Fitness Gym athlete training with dumbbells"
                   fill
                   sizes="(max-width: 768px) 90vw, (max-width: 1024px) 60vw, 45vw"
                   className="object-cover object-top [clip-path:polygon(16%_0%,84%_0%,100%_48%,84%_100%,16%_100%,0%_48%)]"
@@ -102,20 +102,22 @@ export default function AboutSection() {
               >
                 <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z" />
               </svg>
-              <span>About Us</span>
+              <span>About Dhaka Fitness Gym</span>
             </div>
 
             {/* Section Title */}
             <h2 className="text-3xl font-black leading-[1.15] tracking-tight text-[#141414] sm:text-4xl lg:text-[42px]">
-              We Have A Great Deal Of Gym Training Experience
+              Savar&apos;s Dedicated Hub For Strength, Discipline &amp; Results
             </h2>
 
             {/* Intro Paragraph */}
             <p className="text-sm leading-relaxed text-neutral-600 sm:text-base">
-              With 12+ years of professional gym training experience,
-              we&apos;ve helped countless individuals transform their bodies and
-              boost their confidence. Whether you&apos;re just starting or
-              aiming higher, our expert guidance ensures you train smarter.
+              Located at Olympia Plaza, Amar School Shonglogno, Pollibiddut,
+              Savar, Dhaka Fitness Gym is built for members who want real
+              physical transformation in a focused, high-energy environment.
+              Whether you&apos;re building lean muscle, shedding fat, or
+              leveling up your daily fitness, our floor gives you the tools and
+              guidance to stay consistent.
             </p>
 
             {/* Middle Split: Two Feature Items (Left) + Video Thumbnail Card (Right) */}
@@ -142,11 +144,11 @@ export default function AboutSection() {
                   </div>
                   <div>
                     <h3 className="text-base font-extrabold text-[#141414] sm:text-lg">
-                      Certified Trainers
+                      Hands-On Floor Coaching
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-neutral-500 sm:text-sm">
-                      Personalized strength and conditioning coaching tailored
-                      to your fitness level.
+                      Structured workout routines and form guidance built around
+                      your personal body goals.
                     </p>
                   </div>
                 </div>
@@ -171,11 +173,11 @@ export default function AboutSection() {
                   </div>
                   <div>
                     <h3 className="text-base font-extrabold text-[#141414] sm:text-lg">
-                      Exceptional Work Quality
+                      Prime Pollibiddut Location
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-neutral-500 sm:text-sm">
-                      Modern equipment, structured programs, and measurable
-                      weekly progress.
+                      Conveniently located at Olympia Plaza, Amar School
+                      Shonglogno in Savar, Dhaka.
                     </p>
                   </div>
                 </div>
@@ -186,12 +188,12 @@ export default function AboutSection() {
                 <button
                   type="button"
                   onClick={() => setIsVideoOpen(true)}
-                  aria-label="Play gym training preview video"
+                  aria-label="Play Dhaka Fitness Gym training preview video"
                   className="group relative block h-44 w-full sm:h-48 overflow-hidden rounded-sm bg-neutral-900 shadow-md focus:outline-none focus:ring-2 focus:ring-[#E61E2A] focus:ring-offset-2"
                 >
                   <Image
                     src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop"
-                    alt="Male athlete lifting weights in gym"
+                    alt="Male athlete lifting weights at Dhaka Fitness Gym"
                     fill
                     sizes="(max-width: 640px) 100vw, 240px"
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -220,7 +222,7 @@ export default function AboutSection() {
                 href="#contact"
                 className="group inline-flex items-center gap-2.5 bg-[#E61E2A] px-7 py-4 text-xs font-bold uppercase tracking-wider text-white transition-all duration-200 hover:bg-[#c81621] active:scale-[0.99] sm:text-sm"
               >
-                <span>Get A Quote</span>
+                <span>Join Dhaka Fitness Gym</span>
                 <svg
                   className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   fill="none"
@@ -246,7 +248,7 @@ export default function AboutSection() {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Gym training video"
+          aria-label="Dhaka Fitness Gym training video"
           onClick={() => setIsVideoOpen(false)}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
         >
